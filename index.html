@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Shazadakam🥹💕</title>
+    <style>
+        body { background: #FFC0CB; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; font-family: sans-serif; overflow: hidden; }
+        .card { background: white; padding: 30px; border-radius: 30px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 90%; max-width: 400px; }
+        img { width: 180px; height: 180px; border-radius: 50%; border: 4px solid #FFD700; margin-bottom: 20px; animation: pandaPulse 2s infinite ease-in-out; }
+        @keyframes pandaPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        h2 { border: 3px solid #FFD700; padding: 15px; border-radius: 15px; color: #333; font-size: 18px; }
+        button { padding: 12px 25px; font-size: 16px; cursor: pointer; border: none; border-radius: 10px; background: #FF6b81; color: white; margin: 5px; transition: 0.3s; }
+        #hiddenBtn { display: none; }
+        #finalImage { width: 200px; display: none; animation: pop 0.5s ease; }
+        @keyframes pop { 0% { transform: scale(0); } 100% { transform: scale(1); } }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div id="mainContent">
+            <img src="https://i.ibb.co/LkmJ3wH/42a70fef59bb137d0a40613a899119e8.jpg" alt="Panda">
+            <h2>ئامادەی شوم پێ بکەی کە یەکترمان ناسی و بوینە خۆشەویست🥹😂😂💋</h2>
+            <button onclick="checkNo()">نەخێر شوت پێناکەم ..</button>
+            <button id="hiddenBtn" onclick="accept()">باشە دەی ڕازیم تەنیا کەمێک نازم کرد🤭🙈</button>
+        </div>
+        <div id="finalSection" style="display:none;">
+            <img id="finalImage" src="https://i.ibb.co/BwBf8Hh/55cd9f868f597c3da7d4d26f48cf0215.webp.jpg" style="display:block; margin: 0 auto;">
+            <h1>پیرۆزە! 🌸😭😂</h1>
+        </div>
+    </div>
+
+    <script>
+        let count = 0;
+        function checkNo() {
+            count++;
+            if (count >= 2) {
+                document.getElementById('hiddenBtn').style.display = 'inline-block';
+            } else {
+                alert("ناز مەکە! دیسان کلیک بکە 🤭");
+            }
+        }
+
+        function accept() {
+            document.getElementById('mainContent').style.display = 'none';
+            document.getElementById('finalSection').style.display = 'block';
+            document.getElementById('finalImage').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
